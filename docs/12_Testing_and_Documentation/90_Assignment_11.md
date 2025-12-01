@@ -1,22 +1,24 @@
-# Assignment 12
+# Assignment 11
 
 ## Problems
 
-1.  Split into two groups and draw a UML class diagram for Hunt the 
-    Wumpus. One group will wirte the UML for the design given in 
-    in class and the other group will do a UML for an alternative 
-    design (Simon's implementation). You can do this by hand or using 
-    software (for example MS Visio or Gliffy), it's up to you. Once 
-    both groups have a UML diagram we will compare and discuss the 
-    advantages and disadvantages of each design.
+1.  Split into groups of two and draw a UML class diagram for the 
+    updated version of Hunt the Wumpus (with the Hazard class). The 
+    diagram should include both the is-a and has-a relationships. If
+    your added feature is a class include it in the diagram. You can 
+    do this by hand or using software (for example MS Visio or 
+    Gliffy), it's up to you. Submit you UML document.
 
 
 2.  Add a docstring containing a sufficient set of doctest tests and 
-    a call to run those tests to the module below,
+    a call to run those tests to the module below. Write some of your
+    own tests and then ask an AI (chatGPT) to write some additional
+    doctests. Which set do you feel is more thorough/appropriate for
+    our function?
 
         # ScrabbleScoring.py
         LETTER_VALUES = {'A':1, 'B':3, 'C':3, 'D':2, 'E':1, 'F':4, 'G':2,
-                 'H':4, 'I':1, 'J':8, 'K':5, 'L':1, 'M':3, 'N':1,
+                 'H':4, 'I':1, 'J':8, 'K':5, 'L':1, 'M':3, 'N':2,
                  'O':1, 'P':3, 'Q':10, 'R':1, 'S':1, 'T':1, 'U':1,
                  'V':4, 'W':4, 'X':8, 'Y':4, 'Z':10}
         def scrabble_value(s):
@@ -28,11 +30,13 @@
 
 3.  Replace the code below that tests the function isStraight with an 
     equivalent set of doctests. Fill in the body of isStraight and 
-    run the tests on it.
+    run the tests on it. You can fill it in with your assignment 5 or
+    you can see how AI does and run your tests on that.
 
         # is_straight_doctest.py
         def isStraight(hand):
             pass
+        
         if __name__ == '__main__':
             # TEST_HANDS is a list containing the hands of cards to use in testing
             # the function isStraight, and the correct result for each hand.

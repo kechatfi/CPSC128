@@ -18,3 +18,4 @@ The second is a way to embed tests of our methods in our Python code which makes
     classes](05_Example_Playing_card_classes.md)
 1. [Testing with
     doctest](06_Testing_with_doctest.md)
+1. [Assignment 11](90_Assignment_11.md)
